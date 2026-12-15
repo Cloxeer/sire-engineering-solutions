@@ -1,0 +1,338 @@
+# SIRE's words and photo paths. Edit here, then run:  node source/build.mjs
+# Photo names are files in public/images/ without ".webp" (each also has a "-sm" copy for phones).
+site:
+  name: SIRE Engineering Solutions
+  legalName: SIRE Engineering Solutions, LLC
+  email: reach.sire@gmail.com
+  location: Las Cruces, New Mexico
+  logo: images/logo.png
+  logoAlt: SIRE Engineering Solutions
+  favicon: images/favicon.png
+  cta: Start a conversation
+  adviseCta: Advise SIRE
+  skip: Skip to content
+  menu: Open menu
+  photoNote: Photographs are illustrative and do not show SIRE equipment.
+  tagline: Engineering Surfaces. Solving Industrial Challenges.
+  license: Binary Surfaces technology was developed at New Mexico State University and is licensed to SIRE through NMSU's Arrowhead Center.
+  footerExplore: Explore
+  footerContact: Contact
+  partnerLogo: images/fintech-lab-logo.png
+  partnerLogoAlt: Fintech Lab powered by Nusenda, Arrowhead Center
+  partnerUrl: https://arrowheadcenter.nmsu.edu/program/nusenda_fintech_lab/index.html
+
+nav:
+  technology: How it works
+  partner: Manufacturers
+  join: Advisers
+  about: About
+  contact: Contact
+
+# The label under each claim says how solid it is.
+stages:
+  published: Published research
+  lab: SIRE lab result, not yet independently validated
+  development: In development
+  exploring: Exploring
+
+home:
+  meta:
+    title: SIRE Engineering Solutions | Surface engineering for metal
+    description: SIRE is a Las Cruces company developing Binary Surfaces, a microscopic liquid-holding finish for metal, invented at New Mexico State University.
+  hero:
+    title: Move more heat with less pumping power, on parts you already make.
+    body: A microscopic finish for metal that holds a thin film of liquid. Tested so far in the lab.
+    image: plant
+    imageAlt: Rows of pipes and valves inside an industrial plant
+  facts:
+    label: SIRE at a glance
+    items:
+      - value: About 7.5x
+        note: The heat transfer coefficient of plain copper, in pool boiling of an electronics coolant. Peer reviewed, 2017.
+      - value: NMSU
+        note: Invented at New Mexico State University and licensed through its Arrowhead Center.
+      - value: US 10,907,258
+        note: U.S. patent on the surface-etching method.
+  explain:
+    title: Think of a waffle holding syrup.
+    body: The ridges are metal. The tiny squares hold a liquid that stays put. Whatever flows past meets both, millions of times over.
+    more: Solid and liquid working together is why it is called Binary Surfaces. The squares are far too small to see.
+    link: See how it works
+    keys:
+      - Metal
+      - Held liquid
+      - Flow
+  uses:
+    title: Where it matters.
+    lead: Anywhere liquid touches metal and heat, drag or crust causes trouble.
+    items:
+      - title: Electronics cooling
+        body: Chips and power electronics run hot. The goal is to carry that heat away with less pumping.
+        stages: [published]
+        image: server-rack
+        imageAlt: A row of blade servers lit blue in a data center
+      - title: Water and corrosion
+        body: Desalination equipment fights salt water, crust and pitting.
+        stages: [lab]
+        image: water
+        imageAlt: Dark blue water with a gentle ripple
+      - title: Heat exchangers
+        body: Industrial systems lose efficiency at the tube wall.
+        stages: [development]
+        image: copper-fittings
+        imageAlt: A row of new copper pipe fittings
+      - title: Health and food surfaces
+        body: Surfaces that stay cleaner on medical and food processing equipment.
+        stages: [exploring]
+        image: stainless-vessel
+        imageAlt: Stainless steel process vessel with valves and piping
+  maker:
+    title: No redesign.
+    body: The finish goes onto the bare metal part as a surface step. Its shape and geometry stay the same.
+    link: For manufacturers
+    image: gears
+    imageAlt: Large meshing gears inside an industrial machine
+  advisers:
+    title: Help take it out of the lab.
+    body: SIRE is an early-stage company looking for advisers who have done this before.
+    items:
+      - Thermal, water or manufacturing industry
+      - Licensing and commercialization
+      - Fundraising and grants
+      - Health and hygiene regulation
+    image: lab-bench
+    imageAlt: Researcher working at a laboratory bench
+  closing:
+    title: Bring us a surface problem.
+    body: Manufacturers, universities and research groups are welcome.
+
+technology:
+  meta:
+    title: How Binary Surfaces work | SIRE Engineering Solutions
+    description: What Binary Surfaces is, how it is made, what testing has shown and what still has to be proven.
+  hero:
+    title: Solid and liquid, on one surface.
+    body: Binary Surfaces (BiS) is a micro- to nanoscale finish that holds a liquid in place.
+    image: valves
+    imageAlt: Stainless steel valves and pressure gauges on a process line
+  what:
+    title: What it is.
+    plain: Picture an ordinary metal part with a very thin film of liquid that stays put on top of it. Anything that touches the part touches that film too.
+    technical: In engineering terms, BiS is a textured surface that retains a thin, stable liquid layer on a metal component. The chosen liquid sets the properties of the surface.
+  how:
+    title: From bare part to working surface.
+    note: Diagrams are simplified and not to scale.
+    steps:
+      - title: Start with your part
+        body: Bare metal, in the shape you already make.
+      - title: Etch a fine texture
+        body: A controlled etch bites millions of tiny pits into the metal. Nothing is glued or painted on.
+      - title: The pits hold liquid
+        body: The liquid soaks in like water into a paper towel and stays. The liquid you choose sets how the surface behaves.
+  powers:
+    title: What it can change.
+    items:
+      - title: Boiling
+        body: Boiling carries a lot of heat until the bubbles merge into a blanket of vapor. Solid and liquid patches change how bubbles start and grow.
+      - title: Flow
+        body: Liquid drags along a dry wall. Over a held film it can slide, so a pump has less to push against.
+      - title: Corrosion and crust
+        body: Salt water meets the film more than the bare metal, so there is less to attack.
+  knobs:
+    title: Three things you can change.
+    lead: This is where new applications come from.
+    items:
+      - title: The texture
+        question: How big and how close are the pits?
+        effect: Changes how well the film holds and where bubbles start.
+      - title: The held liquid
+        question: What should the surface repel, carry or resist?
+        effect: Changes what the surface does.
+      - title: The flowing fluid
+        question: Water, coolant or sea water? Does it boil?
+        effect: Changes which industry you are serving.
+  results:
+    title: What testing has shown.
+    note: These are laboratory results. Performance in a product or a plant has to be tested there.
+    items:
+      - title: Boiling heat transfer
+        body: About 7.5x the heat transfer coefficient and 2.2x the maximum heat load of plain copper in pool boiling of PF-5060. Holguin, Kota and colleagues, International Journal of Heat and Mass Transfer, 2017.
+        stages: [published]
+      - title: Channel flow
+        body: Less drag together with more heat transfer in slow-flow tests.
+        stages: [lab]
+      - title: Solar stills
+        body: More water evaporated than with untreated surfaces.
+        stages: [lab]
+      - title: Salt water corrosion
+        body: Less pitting than untreated surfaces.
+        stages: [lab]
+      - title: Glass
+        body: Heat, light and water repelling glass. Nothing published yet.
+        stages: [exploring]
+  limits:
+    title: What still has to be proven.
+    items:
+      - The held liquid must not mix with the fluid flowing over it.
+      - It must not boil away.
+      - It must not wash out over time.
+      - Published work covers copper and aluminum.
+      - Everything so far is at laboratory scale.
+  closing:
+    title: Test it on your own component.
+    body: Tell us about the part, the fluid and the operating conditions.
+
+partner:
+  meta:
+    title: For manufacturers | SIRE Engineering Solutions
+    description: Testing, research collaboration and licensing of Binary Surfaces technology for manufacturers and equipment makers.
+  hero:
+    title: From the lab to your line.
+    body: We work with manufacturers, equipment makers and research groups to test the finish on real parts.
+    image: gears
+    imageAlt: Large meshing gears inside an industrial machine
+  types:
+    title: Ways to work together.
+    items:
+      - title: Industry partnerships
+        body: For manufacturers, equipment suppliers and industrial operators.
+      - title: Testing and development
+        body: Application-specific tests and prototypes under relevant conditions.
+      - title: Research collaborations
+        body: For universities, research institutions and laboratories.
+      - title: Technology commercialization
+        body: Licensing, joint development and manufacturing partnerships.
+  path:
+    title: What working together looks like.
+    items:
+      - title: Evaluate
+        body: We look at your component, fluid and conditions.
+      - title: Test
+        body: Application-specific tests against your current surface.
+      - title: Prototype
+        body: Build and check a treated part.
+      - title: Deploy
+        body: Licensing, a manufacturing partnership or a surface-finishing service.
+  send:
+    title: What to tell us first.
+    lead: A short note with these four is enough to start.
+    items:
+      - The part and its material
+      - The fluid that touches it
+      - Temperatures and flow rate
+      - "What goes wrong today: heat, drag, crust or corrosion"
+    image: copper-fittings
+    imageAlt: A row of new copper pipe fittings
+  closing:
+    title: Find out if it is a surface problem.
+    body: A first conversation is usually enough to tell.
+
+join:
+  meta:
+    title: Advisers | SIRE Engineering Solutions
+    description: Advise an early-stage surface-engineering company from New Mexico State University, or join as a student or early-career engineer.
+  hero:
+    title: Help bring this to market.
+    body: SIRE is taking a university invention to market, and is looking for advisers who know industry.
+    image: lab-bench
+    imageAlt: Researcher working at a laboratory bench
+  adviser:
+    title: Where we need advice.
+    items:
+      - title: Industry
+        body: Thermal, water or manufacturing. You know how parts are made, bought and qualified.
+      - title: Commercialization
+        body: You have taken research into a product or a license.
+      - title: Funding
+        body: You have raised money or won research awards.
+      - title: Regulation
+        body: You know the path for medical or food-contact surfaces.
+  team:
+    title: Students and early-career engineers.
+    body: See how research becomes a company.
+    items:
+      - Research-to-market work
+      - Lab testing and prototyping
+      - Business development
+    image: water
+    imageAlt: Dark blue water with a gentle ripple
+  note: SIRE is early-stage. Tell us what you would bring.
+
+about:
+  meta:
+    title: About | SIRE Engineering Solutions
+    description: SIRE stands for Surface-environment Interaction REsearch. Our mission, the inventors and our link to New Mexico State University.
+  hero:
+    title: Born at New Mexico State.
+    body: A surface-engineering company in Las Cruces, New Mexico.
+    image: organ-mountains
+    imageAlt: A desert road leading toward the Organ Mountains on the edge of Las Cruces
+    credit: Organ Mountains, Las Cruces. Bureau of Land Management, public domain.
+  who:
+    title: Who we are.
+    body: SIRE Engineering Solutions develops and commercializes technologies that change how materials interact with heat, water, fluids and contaminants.
+    name: The name stands for Surface-environment Interaction REsearch.
+  mission:
+    title: Our mission.
+    body: Industrial systems lose performance at the surface through poor heat transfer, flow resistance, corrosion, mineral scaling and water loss. SIRE turns advances in surface engineering into practical finishes that fit existing materials and components, so manufacturers can improve performance without redesigning their equipment.
+    vision: A world where the surfaces around us help keep people safe and systems running cooler, cleaner and longer.
+  approach:
+    title: How we work.
+    items:
+      - title: Test against a reference
+        body: Treated surfaces are compared with untreated ones.
+      - title: Check durability
+        body: A surface has to last under real operating conditions.
+      - title: Validate before claiming
+        body: Independent validation comes before performance claims.
+  inventors:
+    title: The inventors.
+    items:
+      - name: Dr. Krishna Kota
+        role: Lead inventor of Binary Surfaces
+      - name: Dr. Sarada Kuravi
+        role: Co-inventor of Binary Surfaces
+    supportLabel: Research on the technology has been supported by
+    support:
+      - National Science Foundation
+      - U.S. Bureau of Reclamation
+      - U.S. Department of Energy
+      - New Mexico Water Resources Research Institute
+  nmsu:
+    title: Our link to NMSU.
+    body:
+      - Binary Surfaces technology was developed at New Mexico State University, a public land-grant research university in Las Cruces.
+      - SIRE holds its license through Arrowhead Center, NMSU's entrepreneurship center.
+    links:
+      - label: New Mexico State University
+        url: https://www.nmsu.edu/about/
+      - label: Arrowhead Center
+        url: https://arrowheadcenter.nmsu.edu/
+  closing:
+    title: Work with us.
+    body: Partners, researchers and advisers are welcome.
+
+contact:
+  meta:
+    title: Contact | SIRE Engineering Solutions
+    description: Start a conversation with SIRE about advising, testing, research collaboration or joining the team.
+  title: Let's start a conversation.
+  body: Pick what fits. It opens an email with the subject filled in.
+  directLabel: Or write to us directly
+  choices:
+    - id: adviser
+      title: Become an adviser
+      body: You have experience you want to share.
+      subject: Advising SIRE
+    - id: partner
+      title: Test or license the technology
+      body: You make or run equipment with a surface problem.
+      subject: Partnership - testing the technology
+    - id: research
+      title: Research collaboration
+      body: You work at a university or laboratory.
+      subject: Research collaboration
+    - id: team
+      title: Join the team
+      body: You are a student or early-career engineer.
+      subject: Joining SIRE

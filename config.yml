@@ -1,0 +1,187 @@
+# SIRE's site is hand-built: its words and photo paths live in source/content.yml (see source/build.mjs).
+# This file only tells the workbench what the project is.
+identity:
+  id: ws_sire-engr_9j75c9
+  slug: sire-engr
+  displayName: SIRE Engineering Solutions
+project:
+  version: 2
+  projectType: web-developer
+  sections:
+    - nav
+    - hero
+    - footer
+  pages:
+    - id: home
+      label: Home
+      path: index.html
+      sections:
+        - nav
+        - hero
+        - footer
+  templateVariant: default
+site:
+  type: web-developer
+  theme:
+    fontDisplay: Geist
+    fontBody: Geist
+    colorText: "#0A3061"
+    colorMuted: "#44597A"
+    colorAccent: "#B31842"
+    colorBackground: "#FFFFFF"
+    colorSurface: "#F3F5F9"
+  brand:
+    name: SIRE Engineering Solutions
+    namePrimary: SIRE
+    nameAccent: Engineering Solutions
+    location: Las Cruces, New Mexico
+    email: reach.sire@gmail.com
+    phone: ""
+    phoneTel: ""
+    foundedYear: ""
+    currentYear: "2026"
+    legalName: SIRE Engineering Solutions, LLC
+    founderNote: ""
+  nav:
+    links: []
+    applyCta:
+      label: Start a conversation
+      href: contact/index.html
+    mobileApplyCta:
+      label: Start a conversation
+      href: contact/index.html
+  hero:
+    eyebrow: Surface engineering · Las Cruces, New Mexico
+    headline: Engineering Surfaces. Solving Industrial Challenges.
+    headlineAccent: ""
+    body: SIRE develops a microscopic finish for metal and glass, designed to help
+      equipment run cooler, cleaner and longer without redesigning it.
+    image: images/hero-droplets.webp
+    imageAlt: Water droplets held on a smooth blue-grey surface
+    primaryCta:
+      label: Start a conversation
+      href: contact/index.html
+  valueProps: []
+  services:
+    showTitle: true
+    showFooterCta: false
+    footerCta:
+      label: ""
+      href: ""
+  confrontation:
+    eyebrow: ""
+    title: ""
+    cards: []
+  framework:
+    eyebrow: ""
+    title: ""
+    paragraphs: []
+    emphasis: ""
+  localBusinessCta:
+    title: Collaborate with SIRE
+    body: We welcome industry partners, manufacturers, universities, research
+      organizations and advisers. Tell us about your technical challenge.
+    cta: Start a conversation
+    href: contact/index.html
+  workflow:
+    eyebrow: ""
+    title: ""
+    steps: []
+  differentiators:
+    title: ""
+    body: ""
+    link:
+      label: ""
+      href: ""
+    items: []
+  pricing:
+    eyebrow: ""
+    title: ""
+    description: ""
+    betaBadge: ""
+    billingToggleOnetime: ""
+    billingToggleMonthly: ""
+    upfrontHeading: ""
+    upfrontPlans: []
+    handoffHeading: ""
+    handoffIntro: ""
+    handoffOptions: []
+    handoffNote: ""
+    waasHeading: ""
+    waasNote: ""
+    waasPlans: []
+    addonsHeading: ""
+    addons: []
+    testimonialNote: ""
+    footerCta:
+      label: ""
+      href: ""
+  contactCta:
+    primaryCta:
+      label: Start a conversation
+      href: contact/index.html
+    secondaryCta:
+      label: Our technology
+      href: technology/index.html
+  applicationForm:
+    eyebrow: ""
+    title: ""
+    body: ""
+    submitLabel: ""
+    successTitle: ""
+    successBody: ""
+    compact: true
+    delivery: formsubmit
+  legalPages: {}
+  footer:
+    services:
+      - label: Binary Surfaces
+        href: technology/index.html
+      - label: Application areas
+        href: index.html#applications
+    company:
+      - label: About
+        href: about/index.html
+      - label: Partner with us
+        href: partner/index.html
+      - label: Contact
+        href: contact/index.html
+    legal: []
+    copyright: © {currentYear} {legalName}. All rights reserved.
+  templateCatalog:
+    priceLabel: ""
+    previewLabel: ""
+    items: []
+  pageCopy:
+    services:
+      eyebrow: ""
+      title: ""
+      description: ""
+    work:
+      eyebrow: ""
+      title: ""
+      description: ""
+    process:
+      eyebrow: ""
+      title: ""
+      description: ""
+    apply:
+      eyebrow: ""
+      title: ""
+      description: ""
+    pricing:
+      eyebrow: ""
+      title: ""
+      description: ""
+  integrations:
+    cmsEnabled: false
+  meta:
+    title: SIRE Engineering Solutions | Surface engineering for metal and glass
+    description: SIRE is a Las Cruces surface-engineering company developing Binary
+      Surfaces, a microscopic finish for metal and glass invented at New Mexico
+      State University.
+  assets:
+    logo: images/logo.png
+    hero: images/hero-droplets.webp
+    getCampusGig: ""
+    whatYourVibe: ""
