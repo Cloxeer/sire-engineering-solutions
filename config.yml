@@ -1,5 +1,3 @@
-# SIRE's site is hand-built: its words and photo paths live in source/content.yml (see source/build.mjs).
-# This file only tells the workbench what the project is.
 identity:
   id: ws_sire-engr_9j75c9
   slug: sire-engr

@@ -112,7 +112,7 @@ export function shell(ctx, page, body) {
   <link rel="icon" href="${root}${c.site.favicon}" type="image/png">
   <link rel="preload" href="${root}fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${root}sire.css?v=3">
-  <link rel="stylesheet" href="${root}pages.css?v=2">
+  <link rel="stylesheet" href="${root}pages.css?v=5">
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">${JSON.stringify(ld).replaceAll("<", "\\u003c")}</script>
 </head>

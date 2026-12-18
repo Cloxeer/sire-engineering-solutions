@@ -14,7 +14,7 @@ site:
   menu: Open menu
   photoNote: Photographs are illustrative and do not show SIRE equipment.
   tagline: Engineering Surfaces. Solving Industrial Challenges.
-  license: Binary Surfaces technology was developed at New Mexico State University and is licensed to SIRE through NMSU's Arrowhead Center.
+  license: Developed at New Mexico State University and licensed through Arrowhead Center.
   footerExplore: Explore
   footerContact: Contact
   partnerLogo: images/fintech-lab-logo.png
@@ -30,8 +30,8 @@ nav:
 
 # The label under each claim says how solid it is.
 stages:
-  published: Published research
-  lab: SIRE lab result, not yet independently validated
+  published: Published research (NMSU)
+  lab: NMSU laboratory results, not yet independently validated
   development: In development
   exploring: Exploring
 
@@ -50,7 +50,7 @@ home:
       - value: About 7.5x
         note: The heat transfer coefficient of plain copper, in pool boiling of an electronics coolant. Peer reviewed, 2017.
       - value: NMSU
-        note: Invented at New Mexico State University and licensed through its Arrowhead Center.
+        note: Where Binary Surfaces was invented.
       - value: US 10,907,258
         note: U.S. patent on the surface-etching method.
   explain:
@@ -87,8 +87,8 @@ home:
         image: stainless-vessel
         imageAlt: Stainless steel process vessel with valves and piping
   maker:
-    title: No redesign.
-    body: The finish goes onto the bare metal part as a surface step. Its shape and geometry stay the same.
+    title: Fits the parts you make.
+    body: The finish goes onto the bare metal part as a surface step. No redesign needed.
     link: For manufacturers
     image: gears
     imageAlt: Large meshing gears inside an industrial machine
@@ -156,7 +156,7 @@ technology:
     note: These are laboratory results. Performance in a product or a plant has to be tested there.
     items:
       - title: Boiling heat transfer
-        body: About 7.5x the heat transfer coefficient and 2.2x the maximum heat load of plain copper in pool boiling of PF-5060. Holguin, Kota and colleagues, International Journal of Heat and Mass Transfer, 2017.
+        body: About 7.5x the heat transfer coefficient and 2.2x the maximum heat load of plain copper in pool boiling of PF-5060. International Journal of Heat and Mass Transfer, 2017.
         stages: [published]
       - title: Channel flow
         body: Less drag together with more heat transfer in slow-flow tests.
@@ -225,12 +225,12 @@ partner:
     imageAlt: A row of new copper pipe fittings
   closing:
     title: Find out if it is a surface problem.
-    body: A first conversation is usually enough to tell.
+    body: A first conversation is often enough to tell.
 
 join:
   meta:
     title: Advisers | SIRE Engineering Solutions
-    description: Advise an early-stage surface-engineering company from New Mexico State University, or join as a student or early-career engineer.
+    description: Advise an early-stage surface-engineering company from New Mexico State University, or join as an early-career engineer.
   hero:
     title: Help bring this to market.
     body: SIRE is taking a university invention to market, and is looking for advisers who know industry.
@@ -248,14 +248,22 @@ join:
       - title: Regulation
         body: You know the path for medical or food-contact surfaces.
   team:
-    title: Students and early-career engineers.
-    body: See how research becomes a company.
+    title: Early-career engineers, including students.
+    body: Paid roles as funding allows. See how research becomes a company.
     items:
       - Research-to-market work
       - Lab testing and prototyping
       - Business development
     image: water
     imageAlt: Dark blue water with a gentle ripple
+  roles:
+    title: Roles we are building.
+    lead: Open as funding allows.
+    items:
+      - title: Technical Lead
+        body: Thermal, mechanical, materials or chemical engineering.
+      - title: COO / Business Lead
+        body: Operations and business development.
   note: SIRE is early-stage. Tell us what you would bring.
 
 about:
@@ -291,18 +299,30 @@ about:
       - name: Dr. Krishna Kota
         role: Lead inventor of Binary Surfaces
       - name: Dr. Sarada Kuravi
-        role: Co-inventor of Binary Surfaces
-    supportLabel: Research on the technology has been supported by
+        role: Founder and Chief Scientific Officer (CSO), SIRE; co-inventor
+    supportLabel: Research behind Binary Surfaces at New Mexico State University has been supported by
     support:
       - National Science Foundation
       - U.S. Bureau of Reclamation
       - U.S. Department of Energy
       - New Mexico Water Resources Research Institute
+  team:
+    title: The team.
+    items:
+      - name: Dr. Sarada Kuravi
+        role: Founder and Chief Scientific Officer (CSO)
+      - name: Technical Lead
+        role: A role we are building
+        open: true
+      - name: COO / Business Lead
+        role: A role we are building
+        open: true
+    link: See the open roles
   nmsu:
     title: Our link to NMSU.
     body:
-      - Binary Surfaces technology was developed at New Mexico State University, a public land-grant research university in Las Cruces.
-      - SIRE holds its license through Arrowhead Center, NMSU's entrepreneurship center.
+      - Developed at New Mexico State University and licensed through Arrowhead Center.
+      - SIRE licenses U.S. Patent 10,907,258 from New Mexico State University through Arrowhead Center. Additional patent applications are pending.
     links:
       - label: New Mexico State University
         url: https://www.nmsu.edu/about/
@@ -334,5 +354,5 @@ contact:
       subject: Research collaboration
     - id: team
       title: Join the team
-      body: You are a student or early-career engineer.
+      body: You are an early-career engineer, including students.
       subject: Joining SIRE

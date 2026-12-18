@@ -158,6 +158,12 @@ function join(ctx) {
         <div class="actions">${contactAs("team", c.site.cta)}</div>
       </div>
     </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      ${head(j.roles)}
+      ${rows(j.roles.items, "quad")}
+    </div>
   </section>`;
 }
 
@@ -185,6 +191,13 @@ function about(ctx) {
     </div>
   </section>
   <section class="section">
+    <div class="wrap">
+      <div class="head" data-reveal><h2>${esc(a.team.title)}</h2></div>
+      <ul class="people people--team">${a.team.items.map((person) => `<li data-reveal${person.open ? ' class="is-open"' : ""}><h3>${esc(person.name)}</h3>${paragraph(person.role)}</li>`).join("")}</ul>
+      <div class="actions">${textLink(ctx.link("join"), a.team.link)}</div>
+    </div>
+  </section>
+  <section class="section section--tint">
     <div class="wrap statement" data-reveal>
       <h2>${esc(a.nmsu.title)}</h2>
       <div>${a.nmsu.body.map((text) => paragraph(text)).join("")}<div class="actions">${a.nmsu.links

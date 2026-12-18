@@ -10,7 +10,7 @@
 .hero-words { padding-block: var(--s-7) var(--s-6); }
 .hero h1 { max-width: 16em; }
 .hero-body { margin-top: var(--s-3); font-size: clamp(1.125rem, 1.6vw, 1.375rem); line-height: 1.5; max-width: 46ch; color: #e6ecf7; }
-.credit { margin-top: var(--s-4); max-width: none; font: 400 0.75rem / 1.5 var(--mono); color: var(--on-dark-muted); }
+.credit { margin-top: var(--s-4); max-width: none; font: 400 0.8125rem / 1.5 var(--mono); color: var(--on-dark-muted); }
 
 /* Three facts, ruled like a drawing sheet */
 .facts { border-bottom: 1px solid var(--line); }
@@ -73,7 +73,7 @@
 
 /* How solid each claim is: solid = published, outline = SIRE lab, dashed = early */
 .tags { display: flex; flex-wrap: wrap; gap: var(--s-1); margin-top: var(--s-2); }
-.tag { font: 500 0.75rem / 1.4 var(--mono); padding: 6px 10px; border: 1px solid var(--navy); color: var(--navy); }
+.tag { font: 500 0.8125rem / 1.4 var(--mono); padding: 6px 10px; border: 1px solid var(--navy); color: var(--navy); }
 .tag--published { background: var(--navy); color: var(--white); }
 .tag--development, .tag--exploring { border-style: dashed; }
 
@@ -126,6 +126,10 @@
 .people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); }
 .people li { padding: var(--s-4); background: var(--white); border-top: 3px solid var(--crimson); }
 .people p { margin-top: var(--s-1); color: var(--muted); }
+.people--team { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.people--team li { background: var(--tint); }
+.people li.is-open { border-top-color: var(--navy); }
+.people + .actions { margin-top: var(--s-5); }
 .support { margin-top: var(--s-6); }
 .support > p { font: 500 0.8125rem / 1.4 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: var(--s-2); }
 .support .checks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s-4); }
