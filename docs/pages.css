@@ -26,6 +26,8 @@
 .section--tint { background: var(--tint); }
 .section--navy { background: var(--night); color: var(--white); }
 .section--navy p { color: var(--on-dark-muted); }
+.section--aggie { background: var(--aggie); color: var(--white); }
+.section--aggie p { color: rgba(255, 255, 255, 0.9); }
 .head { margin-bottom: var(--s-6); max-width: 760px; }
 .head .lead { margin-top: var(--s-2); }
 .fine { margin-top: var(--s-4); font-size: 0.9375rem; color: var(--muted); }
@@ -132,8 +134,13 @@
 .people + .actions { margin-top: var(--s-5); }
 .support { margin-top: var(--s-6); }
 .support > p { font: 500 0.8125rem / 1.4 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: var(--s-2); }
-.support .checks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s-4); }
-.support .checks li:nth-child(2) { border-top: 1px solid var(--line); }
+.support > p.support-more { font: 400 1rem / 1.5 var(--font); letter-spacing: 0; text-transform: none; margin: var(--s-2) 0 0; }
+.logos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-2); }
+.logos li { display: flex; align-items: center; justify-content: center; min-height: 7.5rem; padding: var(--s-3) var(--s-4); background: var(--night); }
+.logos img { display: block; height: 3.5rem; width: auto; max-width: 100%; object-fit: contain; }
+.logos--one { grid-template-columns: minmax(0, 18rem); margin-bottom: var(--s-4); }
+.logos--bare li { background: transparent; padding: 0; min-height: 0; justify-content: flex-start; }
+.logos--bare img { height: 4rem; }
 
 /* Contact */
 .contact { min-height: calc(100vh - var(--header-h) - 200px); }
@@ -177,8 +184,8 @@
   .gear { right: -200px; opacity: 0.6; }
 }
 @media (max-width: 599px) {
-  .quad, .people, .path, .support .checks { grid-template-columns: minmax(0, 1fr); }
-  .support .checks li:nth-child(2) { border-top: 0; }
+  .quad, .people, .path, .logos { grid-template-columns: minmax(0, 1fr); }
+  .logos--one { grid-template-columns: minmax(0, 1fr); }
   .hero .actions .btn { flex: 1 1 100%; }
   .hero .actions { gap: var(--s-2); }
 }

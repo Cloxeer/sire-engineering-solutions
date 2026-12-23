@@ -173,11 +173,12 @@ site:
       description: ""
   integrations:
     cmsEnabled: false
+    customDomain: sireengineering.com
   meta:
-    title: SIRE Engineering Solutions | Surface engineering for metal and glass
-    description: SIRE is a Las Cruces surface-engineering company developing Binary
-      Surfaces, a microscopic finish for metal and glass invented at New Mexico
-      State University.
+    title: SIRE Engineering Solutions | Binary Surfaces & Surface Engineering
+    description: SIRE develops Binary Surfaces, a liquid-retaining metal surface for
+      exploring heat transfer, flow and corrosion performance. Based in Las Cruces,
+      New Mexico.
   assets:
     logo: images/logo.png
     hero: images/hero-droplets.webp

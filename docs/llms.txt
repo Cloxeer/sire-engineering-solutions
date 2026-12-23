@@ -1,0 +1,12 @@
+# SIRE Engineering Solutions | Binary Surfaces & Surface Engineering
+
+> SIRE develops Binary Surfaces, a liquid-retaining metal surface for exploring heat transfer, flow and corrosion performance. Based in Las Cruces, New Mexico.
+
+## Pages
+
+- [SIRE Engineering Solutions | Binary Surfaces & Surface Engineering](https://sireengineering.com/): SIRE develops Binary Surfaces, a liquid-retaining metal surface for exploring heat transfer, flow and corrosion performance. Based in Las Cruces, New Mexico.
+- [About SIRE Engineering Solutions | Las Cruces, New Mexico](https://sireengineering.com/about/): SIRE is a Las Cruces surface-engineering company built on Binary Surfaces, invented at New Mexico State University. Our mission, the inventors and the team.
+- [Contact | SIRE Engineering Solutions](https://sireengineering.com/contact/): Start a conversation with SIRE about advising, testing, research collaboration or joining the team.
+- [Advisers | SIRE Engineering Solutions](https://sireengineering.com/join/): Advise an early-stage surface-engineering company from New Mexico State University, or join as an early-career engineer.
+- [Industrial Surface Testing & Partnerships | SIRE](https://sireengineering.com/partner/): Explore testing, research and licensing partnerships with SIRE. Evaluate Binary Surfaces on real components under your operating conditions.
+- [How Binary Surfaces work | SIRE Engineering Solutions](https://sireengineering.com/technology/): How Binary Surfaces use a micro- to nanoscale texture to retain a thin liquid layer on metal, what testing has shown and what still has to be proven.

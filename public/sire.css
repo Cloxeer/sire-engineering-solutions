@@ -7,6 +7,7 @@
 
 :root {
   --navy: #0a3061; --night: #061a36; --crimson: #b31842; --crimson-deep: #8f1234;
+  --aggie: #8c0b42; /* NMSU Aggie Crimson, from brand.nmsu.edu/color */
   --white: #fff; --tint: #eef1f6; --ink: #0b1c34; --muted: #47566e; --line: rgba(11, 28, 52, 0.16);
   --on-dark-muted: #c3d0e6; --line-dark: rgba(255, 255, 255, 0.2);
 
@@ -29,7 +30,7 @@ ul, ol { list-style: none; }
 a { color: inherit; }
 p { max-width: 62ch; }
 :focus-visible { outline: 2px solid var(--crimson); outline-offset: 3px; }
-.hero :focus-visible, .band :focus-visible, .closing :focus-visible, .section--navy :focus-visible, .site-footer :focus-visible { outline-color: var(--white); }
+.hero :focus-visible, .band :focus-visible, .closing :focus-visible, .section--navy :focus-visible, .section--aggie :focus-visible, .site-footer :focus-visible { outline-color: var(--white); }
 .skip { position: absolute; left: var(--s-2); top: -96px; z-index: 100; background: var(--crimson); color: var(--white); padding: var(--s-1) var(--s-3); }
 .skip:focus { top: var(--s-2); }
 

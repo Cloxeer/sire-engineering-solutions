@@ -4,7 +4,7 @@
  * Owns: Section order (the story) for every page.
  * Depends on: blocks.mjs; used by build.mjs.
  */
-import { button, closing, diagram, esc, head, hero, img, paragraph, tags, textLink } from "./blocks.mjs";
+import { button, closing, diagram, esc, externalLink, head, hero, img, logos, paragraph, tags, textLink } from "./blocks.mjs";
 
 const HALF = "(min-width: 900px) 50vw, 100vw";
 
@@ -98,7 +98,7 @@ function technology(ctx) {
   <section class="section">
     <div class="wrap">
       ${head(t.results)}
-      <ul class="rows rows--tagged">${t.results.items.map((row) => `<li data-reveal><h3>${esc(row.title)}</h3><div>${paragraph(row.body)}${tags(ctx, row.stages)}</div></li>`).join("")}</ul>
+      <ul class="rows rows--tagged">${t.results.items.map((row) => `<li data-reveal><h3>${esc(row.title)}</h3><div>${paragraph(row.body)}${tags(ctx, row.stages)}${row.source ? externalLink(row.source.url, row.source.label) : ""}</div></li>`).join("")}</ul>
       ${paragraph(t.results.note, "fine")}
     </div>
   </section>
@@ -187,7 +187,7 @@ function about(ctx) {
     <div class="wrap">
       ${head(a.inventors)}
       <ul class="people">${a.inventors.items.map((person) => `<li data-reveal><h3>${esc(person.name)}</h3>${paragraph(person.role)}</li>`).join("")}</ul>
-      <div class="support" data-reveal>${paragraph(a.inventors.supportLabel)}${checks(a.inventors.support)}</div>
+      <div class="support" data-reveal>${paragraph(a.inventors.supportLabel)}${logos(ctx, a.inventors.support)}<p class="support-more">${esc(a.inventors.supportMore)}</p></div>
     </div>
   </section>
   <section class="section">
@@ -197,11 +197,11 @@ function about(ctx) {
       <div class="actions">${textLink(ctx.link("join"), a.team.link)}</div>
     </div>
   </section>
-  <section class="section section--tint">
+  <section class="section section--aggie">
     <div class="wrap statement" data-reveal>
       <h2>${esc(a.nmsu.title)}</h2>
-      <div>${a.nmsu.body.map((text) => paragraph(text)).join("")}<div class="actions">${a.nmsu.links
-        .map((l) => `<a class="text-link" href="${esc(l.url)}" rel="noopener">${esc(l.label)}<span aria-hidden="true">→</span></a>`)
+      <div>${logos(ctx, [a.nmsu.logo], "logos--one logos--bare")}${a.nmsu.body.map((text) => paragraph(text)).join("")}<div class="actions">${a.nmsu.links
+        .map((l) => externalLink(l.url, l.label))
         .join("")}</div></div>
     </div>
   </section>
@@ -218,6 +218,7 @@ function contact(ctx) {
       <div>
         <h1>${esc(k.title)}</h1>
         ${paragraph(k.body, "lead")}
+        ${paragraph(k.prompt)}
         <div class="direct">
           ${paragraph(k.directLabel)}
           <a href="mailto:${esc(c.site.email)}">${esc(c.site.email)}</a>

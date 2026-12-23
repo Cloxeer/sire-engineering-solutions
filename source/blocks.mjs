@@ -37,8 +37,14 @@ export function img(ctx, name, alt, sizes, first = false) {
   return `<img src="${base}.webp" srcset="${base}-sm.webp ${Math.round(width / 2)}w, ${base}.webp ${width}w" sizes="${sizes}" width="${width}" height="${height}" alt="${esc(alt)}" ${loading}>`;
 }
 
+// Logo tiles: each logo is a white or light version, shown on a dark tile. Size attributes stop the page jumping.
+export const logos = (ctx, items, className = "") =>
+  `<ul class="logos${className ? ` ${className}` : ""}">${items
+    .map((item) => `<li><img src="${ctx.root}${item.logo}" width="${item.width}" height="${item.height}" alt="${esc(item.name)}" loading="lazy" decoding="async"></li>`)
+    .join("")}</ul>`;
 export const button = (href, label, kind = "solid") => `<a class="btn btn--${kind}" href="${href}">${esc(label)}</a>`;
 export const textLink = (href, label) => `<a class="text-link" href="${href}">${esc(label)}<span aria-hidden="true">→</span></a>`;
+export const externalLink = (href, label) => `<a class="text-link" href="${esc(href)}" rel="noopener">${esc(label)}<span aria-hidden="true">→</span></a>`;
 export const paragraph = (text, className = "") => `<p${className ? ` class="${className}"` : ""}>${esc(text)}</p>`;
 export const head = (block) =>
   `<div class="head" data-reveal><h2>${esc(block.title)}</h2>${block.lead ? paragraph(block.lead, "lead") : ""}</div>`;
@@ -94,6 +100,7 @@ export function diagram(step) {
 export function shell(ctx, page, body) {
   const { c, root, link } = ctx;
   const meta = c[page].meta;
+  const canonical = `${ctx.origin}/${PAGES[page].replace(/index\.html$/, "")}`;
   const current = (key) => (key === page ? ' aria-current="page"' : "");
   const navLinks = NAV_ORDER.map((key) => `<a href="${link(key)}"${current(key)}>${esc(c.nav[key])}</a>`).join("");
   const footerLinks = [...NAV_ORDER, "contact"].map((key) => `<a href="${link(key)}">${esc(c.nav[key])}</a>`).join("");
@@ -106,13 +113,15 @@ export function shell(ctx, page, body) {
   <title>${esc(meta.title)}</title>
   <meta name="description" content="${esc(meta.description)}">
   <meta name="theme-color" content="#061a36">
+  <link rel="canonical" href="${canonical}">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="${canonical}">
   <meta property="og:title" content="${esc(meta.title)}">
   <meta property="og:description" content="${esc(meta.description)}">
   <link rel="icon" href="${root}${c.site.favicon}" type="image/png">
   <link rel="preload" href="${root}fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="${root}sire.css?v=3">
-  <link rel="stylesheet" href="${root}pages.css?v=5">
+  <link rel="stylesheet" href="${root}sire.css?v=4">
+  <link rel="stylesheet" href="${root}pages.css?v=8">
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">${JSON.stringify(ld).replaceAll("<", "\\u003c")}</script>
 </head>

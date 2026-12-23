@@ -37,8 +37,8 @@ stages:
 
 home:
   meta:
-    title: SIRE Engineering Solutions | Surface engineering for metal
-    description: SIRE is a Las Cruces company developing Binary Surfaces, a microscopic liquid-holding finish for metal, invented at New Mexico State University.
+    title: SIRE Engineering Solutions | Binary Surfaces & Surface Engineering
+    description: SIRE develops Binary Surfaces, a liquid-retaining metal surface for exploring heat transfer, flow and corrosion performance. Based in Las Cruces, New Mexico.
   hero:
     title: Move more heat with less pumping power, on parts you already make.
     body: A microscopic finish for metal that holds a thin film of liquid. Tested so far in the lab.
@@ -109,7 +109,7 @@ home:
 technology:
   meta:
     title: How Binary Surfaces work | SIRE Engineering Solutions
-    description: What Binary Surfaces is, how it is made, what testing has shown and what still has to be proven.
+    description: How Binary Surfaces use a micro- to nanoscale texture to retain a thin liquid layer on metal, what testing has shown and what still has to be proven.
   hero:
     title: Solid and liquid, on one surface.
     body: Binary Surfaces (BiS) is a micro- to nanoscale finish that holds a liquid in place.
@@ -158,6 +158,9 @@ technology:
       - title: Boiling heat transfer
         body: About 7.5x the heat transfer coefficient and 2.2x the maximum heat load of plain copper in pool boiling of PF-5060. International Journal of Heat and Mass Transfer, 2017.
         stages: [published]
+        source:
+          label: Read the paper
+          url: https://doi.org/10.1016/j.ijheatmasstransfer.2017.06.132
       - title: Channel flow
         body: Less drag together with more heat transfer in slow-flow tests.
         stages: [lab]
@@ -184,8 +187,8 @@ technology:
 
 partner:
   meta:
-    title: For manufacturers | SIRE Engineering Solutions
-    description: Testing, research collaboration and licensing of Binary Surfaces technology for manufacturers and equipment makers.
+    title: Industrial Surface Testing & Partnerships | SIRE
+    description: Explore testing, research and licensing partnerships with SIRE. Evaluate Binary Surfaces on real components under your operating conditions.
   hero:
     title: From the lab to your line.
     body: We work with manufacturers, equipment makers and research groups to test the finish on real parts.
@@ -268,8 +271,8 @@ join:
 
 about:
   meta:
-    title: About | SIRE Engineering Solutions
-    description: SIRE stands for Surface-environment Interaction REsearch. Our mission, the inventors and our link to New Mexico State University.
+    title: About SIRE Engineering Solutions | Las Cruces, New Mexico
+    description: SIRE is a Las Cruces surface-engineering company built on Binary Surfaces, invented at New Mexico State University. Our mission, the inventors and the team.
   hero:
     title: Born at New Mexico State.
     body: A surface-engineering company in Las Cruces, New Mexico.
@@ -302,10 +305,19 @@ about:
         role: Founder and Chief Scientific Officer (CSO), SIRE; co-inventor
     supportLabel: Research behind Binary Surfaces at New Mexico State University has been supported by
     support:
-      - National Science Foundation
-      - U.S. Bureau of Reclamation
-      - U.S. Department of Energy
-      - New Mexico Water Resources Research Institute
+      - name: National Science Foundation
+        logo: images/logos/nsf.png
+        width: 688
+        height: 256
+      - name: U.S. Bureau of Reclamation
+        logo: images/logos/reclamation.png
+        width: 450
+        height: 148
+      - name: U.S. Department of Energy
+        logo: images/logos/doe.svg
+        width: 191
+        height: 55
+    supportMore: And the New Mexico Water Resources Research Institute.
   team:
     title: The team.
     items:
@@ -320,6 +332,11 @@ about:
     link: See the open roles
   nmsu:
     title: Our link to NMSU.
+    logo:
+      name: New Mexico State University
+      logo: images/logos/nmsu.svg
+      width: 155
+      height: 41
     body:
       - Developed at New Mexico State University and licensed through Arrowhead Center.
       - SIRE licenses U.S. Patent 10,907,258 from New Mexico State University through Arrowhead Center. Additional patent applications are pending.
@@ -328,6 +345,8 @@ about:
         url: https://www.nmsu.edu/about/
       - label: Arrowhead Center
         url: https://arrowheadcenter.nmsu.edu/
+      - label: Patent record
+        url: https://patents.google.com/patent/US10907258B1/en
   closing:
     title: Work with us.
     body: Partners, researchers and advisers are welcome.
@@ -338,6 +357,7 @@ contact:
     description: Start a conversation with SIRE about advising, testing, research collaboration or joining the team.
   title: Let's start a conversation.
   body: Pick what fits. It opens an email with the subject filled in.
+  prompt: Have a component or surface challenge involving heat transfer, fluid flow, corrosion or scaling? Tell us the part material, fluid, operating temperature, flow conditions and the problem you want to solve. You do not need to share confidential details in a first message. We welcome conversations with manufacturers, equipment makers, universities and research groups.
   directLabel: Or write to us directly
   choices:
     - id: adviser
